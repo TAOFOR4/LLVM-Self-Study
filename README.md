@@ -11,3 +11,4 @@ LLVM-Self-Study
 - https://github.com/llvm/llvm-project/
 - https://llvm.org/docs/GettingStarted.html#getting-started-with-llvm
 - https://llvm.org/docs/LangRef.html?utm_source=chatgpt.com
+- https://www.cs.cornell.edu/~asampson/blog/llvm.html
