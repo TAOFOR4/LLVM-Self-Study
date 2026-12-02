@@ -1,0 +1,14 @@
+digraph "CFG for 'test' function" {
+	label="CFG for 'test' function";
+
+	Node0x6155b0f5a610 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#d6524470" fontname="Courier",label="{0:\l|  %1 = alloca i32, align 4\l  %2 = alloca i32, align 4\l  store i32 0, ptr %1, align 4\l  br label %3\l}"];
+	Node0x6155b0f5a610 -> Node0x6155b0f5a510[tooltip="0 -> 3\nProbability 100.00%" ];
+	Node0x6155b0f5a510 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870" fontname="Courier",label="{3:\l|  %4 = load i32, ptr %1, align 4\l  %5 = icmp slt i32 %4, 2\l  br i1 %5, label %6, label %10\l|{<s0>T|<s1>F}}"];
+	Node0x6155b0f5a510:s0 -> Node0x6155b0f5cd50[tooltip="3 -> 6\nProbability 96.88%" ];
+	Node0x6155b0f5a510:s1 -> Node0x6155b0f5cda0[tooltip="3 -> 10\nProbability 3.12%" ];
+	Node0x6155b0f5cd50 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870" fontname="Courier",label="{6:\l|  store i32 0, ptr %2, align 4\l  br label %7\l}"];
+	Node0x6155b0f5cd50 -> Node0x6155b0f5cf80[tooltip="6 -> 7\nProbability 100.00%" ];
+	Node0x6155b0f5cf80 [shape=record,color="#b70d28ff", style=filled, fillcolor="#b70d2870" fontname="Courier",label="{7:\l|  %8 = load i32, ptr %1, align 4\l  %9 = add nsw i32 %8, 1\l  store i32 %9, ptr %1, align 4\l  br label %3, !llvm.loop !6\l}"];
+	Node0x6155b0f5cf80 -> Node0x6155b0f5a510[tooltip="7 -> 3\nProbability 100.00%" ];
+	Node0x6155b0f5cda0 [shape=record,color="#3d50c3ff", style=filled, fillcolor="#d6524470" fontname="Courier",label="{10:\l|  ret void\l}"];
+}
